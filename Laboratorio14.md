@@ -1,4 +1,5 @@
-# Laboratorio14: Security Auditing and Vulnerability Identification in Linux
+# Laboratorio14: Security Auditing and Vulnerability Identification on OS
+
 
 **Curso:** Sistemas Operativos  
 **Tema:** Seguridad y protección de sistemas operativos  
