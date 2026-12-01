@@ -3,7 +3,7 @@
 **Curso:** Sistemas Operativos  
 **Tema:** Seguridad y protección de sistemas operativos  
 **Entorno:** Oracle VirtualBox, Kali Linux y Metasploitable 2  
-**Duración:** 120 minutos
+
 
 ## 1. Objetivo
 
