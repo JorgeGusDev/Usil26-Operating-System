@@ -2,7 +2,7 @@
 
 **Curso:** Sistemas Operativos  
 **Tema:** Seguridad y protección de sistemas operativos  
-**Entorno:** Oracle VirtualBox, Kali Linux y Metasploitable 2  
+**Entorno:** Oracle VirtualBox, Kali Linux y Metasploitable 2   
 
 
 ## 1. Objetivo
